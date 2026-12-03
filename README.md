@@ -1,71 +1,49 @@
-&#x20;\<div align="center">
+\<div align="center">
 
-&#x20; \<img src="[https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png](https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png)" width="400" alt="Developer Illustration">
+\<h1>CLISTABENDY3\</h1>
 
-&#x20; \<h1>Hi, I'm clistabendy3-igtm! 👋\</h1>
+\<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=24&duration=3000&pause=1000&color=CC785C&center=true&vCenter=true&width=650&lines=Creative+Developer;Software+%26+Web+Enthusiast;Always+Learning+New+Things;Building+Ideas+Into+Reality;Welcome+to+clistabendy3](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&weight=500\&size=24\&duration=3000\&pause=1000\&color=CC785C\&center=true\&vCenter=true\&width=650\&lines=Creative+Developer;Software+%26+Web+Enthusiast;Always+Learning+New+Things;Building+Ideas+Into+Reality;Welcome+to+clistabendy3)!" alt="Typing SVG" />
 
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=24&duration=3000&pause=1000&color=CC785C&center=true&vCenter=true&width=600&lines=Creative+Developer;Software+%26+Web+Enthusiast;Always+Learning+New+Things;Building+Ideas+Into+Reality](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&weight=500\&size=24\&duration=3000\&pause=1000\&color=CC785C\&center=true\&vCenter=true\&width=600\&lines=Creative+Developer;Software+%26+Web+Enthusiast;Always+Learning+New+Things;Building+Ideas+Into+Reality)" alt="Typing SVG">
+\<br/>
 
-&#x20; \<p>     A passionate technology enthusiast who enjoys exploring software development, creating digital experiences, and learning new technologies. I love experimenting with ideas and turning them into functional projects.   \</p>
+\<img src="[https://img.shields.io/badge/MIT%20License-CC785C?style=for-the-badge&logo=opensourceinitiative&logoColor=white](https://img.shields.io/badge/MIT%20License-CC785C?style=for-the-badge\&logo=opensourceinitiative\&logoColor=white)" alt="MIT License" /> \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python" /> \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS" /> \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML" /> \<img src="[https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge\&logo=googlecloud\&logoColor=white)" alt="Google Cloud" /> \<img src="[https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white](https://img.shields.io/badge/Unity-000000?style=for-the-badge\&logo=unity\&logoColor=white)" alt="Unity" /> \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript" /> \<img src="[https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)" alt="Express.js" />
 
 \</div>
 
 ---
 
-### 🚀 About Me
+### 👋 About Me
 
-- 💻 Interested in software and web development.
+Hello! I'm **clistabendy3**, a technology enthusiast interested in software development and digital creativity.
+
 - 🌱 Always learning and exploring new technologies.
-- 🛠️ Enjoy solving problems and building creative solutions.
-- 🤝 Open to collaborating on interesting open-source projects.
-- 🚀 Exploring innovative ideas and experimental software.
-- 🐙 GitHub: [@clistabendy3-igtm](https://github.com/clistabendy3-igtm)
+- 💻 Interested in software and web development.
+- 🚀 Enjoy experimenting with creative ideas and projects.
+- 🤝 Open to collaboration and learning from others.
 
----
-
-## 🛠️ Tech Stack
-
-### Frontend
-
-
-
-
-
-\
-
-
-### Backend
-
-
-\
-
-
-### Tools & Others
-
-
-
-\
-
-
----
-
-## 📊 GitHub Statistics
+### 🛠️ Tech Stack
 
 \<div align="center">
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=clistabendy3-igtm&show_icons=true&theme=transparent&title_color=CC785C&icon_color=CC785C&text_color=FFFFFF&border_color=CC785C](https://github-readme-stats.vercel.app/api?username=clistabendy3-igtm\&show_icons=true\&theme=transparent\&title_color=CC785C\&icon_color=CC785C\&text_color=FFFFFF\&border_color=CC785C)" width="49%" alt="GitHub Stats">
-
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=clistabendy3-igtm&layout=compact&theme=transparent&title_color=CC785C&text_color=FFFFFF&border_color=CC785C](https://github-readme-stats.vercel.app/api/top-langs/?username=clistabendy3-igtm\&layout=compact\&theme=transparent\&title_color=CC785C\&text_color=FFFFFF\&border_color=CC785C)" width="49%" alt="Top Languages">
+\<img src="[https://skillicons.dev/icons?i=html,css,js,python,nodejs,express,git,github,vscode,docker&theme=dark](https://skillicons.dev/icons?i=html,css,js,python,nodejs,express,git,github,vscode,docker\&theme=dark)" alt="Tech Stack" />
 
 \</div>
 
----
-
-## 📫 Connect With Me
+### 📊 GitHub Statistics
 
 \<div align="center">
 
-\<a href="[https://github.com/clistabendy3-igtm](https://github.com/clistabendy3-igtm)">   \<img src="[https://img.shields.io/badge/GitHub-292524?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-292524?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"> \</a>
+\<img src="[https://streak-stats.demolab.com?user=clistabendy3&theme=dark&background=151515&ring=CC785C&fire=CC785C&currStreakLabel=CC785C&sideLabels=CC785C&dates=999999&border=CC785C](https://streak-stats.demolab.com?user=clistabendy3\&theme=dark\&background=151515\&ring=CC785C\&fire=CC785C\&currStreakLabel=CC785C\&sideLabels=CC785C\&dates=999999\&border=CC785C)" alt="GitHub Streak Stats" />
+
+\</div>
+
+### 📫 Connect With Me
+
+\<div align="center">
+
+\<a href="[https://github.com/clistabendy3](https://github.com/clistabendy3)">
+\<img src="[https://img.shields.io/badge/GitHub-clistabendy3-292524?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-clistabendy3-292524?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
+\</a>
 
 \</div>
 
@@ -73,10 +51,6 @@
 
 \<div align="center">
 
-### 🟠 Thanks for Visiting!
-
-*Keep Learning, Keep Building, Keep Innovating.*
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=CC785C&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=CC785C\&height=100\&section=footer)" width="100%" alt="Footer">
+**Building Ideas Into Reality.**
 
 \</div>
